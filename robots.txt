@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://us-derilaergo.onrender.com/sitemap.xml
